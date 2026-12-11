@@ -13,13 +13,13 @@ cd $SCRIPTPATH
 
 # Date of the latest edit + today's news (one line per entry). Both are shown
 # in the terminal and in the GUI window. Update these together on each edit.
-EDIT_DATE=2026-12-10
+EDIT_DATE=2026-12-11
 NEWS=(
 "Season's greetings from btctick! May your stockings be full of sats."
-"Latvian 117 EUR desktop miner gives 1-in-25,400 yearly block odds."
-"The Fed raised rates 0.25%, with at least two more hikes expected."
-"BTC dipped back to \$49K ahead of U.S. inflation data."
-"Google models a 21-second quantum attack - on machines yet to exist."
+"BTC dropped nearly 5% to \$46,700 as AI fears hit Asian tech stocks."
+"U.S. inflation eased in November, but core stays above Fed's target."
+"Older Ledger wallet users urged to move funds after coin thefts."
+"Goldman pulled its bitcoin income ETF before it ever launched."
 )
 
 #Spinning icon stuff:
