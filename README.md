@@ -5,7 +5,7 @@
 <p align="center"><b>Bitcoin market price ticker for Linux terminals</b><br>
 Since 2018 · Public domain</p>
 
-### Happy Bitcoin bear year 2026!
+### Happy Bitcoin bear year 2027!
 
 btctick shows the current Bitcoin price, market cap and 24h trading volume
 straight from coinmarketcap.com, in USD or EUR, in your terminal or in a small window.
